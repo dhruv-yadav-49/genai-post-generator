@@ -10,7 +10,7 @@ A premium, highly interactive Streamlit application that generates high-performi
   - **Custom CTAs:** Easily add conversational CTAs (e.g., "Link in comments", "DM me", or engaging questions).
 - **👁️ Live LinkedIn Feed Preview:** A pixel-perfect simulation of how your generated post will look on the desktop LinkedIn feed, including reactions, stats, and action buttons.
 - **📈 AI Content Coach:** Get instant ratings (1-10) for your **Hook Strength**, **Readability**, and **Engagement**, along with 2 specific suggestions for improvement.
-- **💡 Hook Variation Generator:** Generate 3 alternative opening hooks (Curiosity/Question, Bold/Contrarian, and Data/Metric) to test which one works best.
+- **💡 Hook Variation Generator:** Generate 3 alternative opening hooks (Curiosity/Question, Bold/Contrarian, and Data/Metric) to test which one works best and suitable.
 
 ## 🛠️ Tech Stack
 
